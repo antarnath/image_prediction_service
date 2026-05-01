@@ -71,7 +71,7 @@ jobs:
             -e PORT=8000 \
             -e ENVIRONMENT=dev \
             -e TESTING=1 \
-            -e DATABASE_URL=sqlite://sqlite.db \
+            -e DATABASE_URL=sqlite:///sqlite.db \
             -p 8000:8000 \
             test-image
       
